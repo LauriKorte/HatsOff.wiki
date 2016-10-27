@@ -23,3 +23,15 @@ Tämä dokumentaatio on virallinen suunnitelma syksyllä 2016 toteutettavaan har
 - Vaikka pelaajille näytetään graafinen esitys Javascriptillä, suoritetaan ohjelman logiikat ASP.NETin serverin puolella. kyllä
 - Highscoret "Top Hatters"-lista, toteutetaan klassisella ASP.NETillä.
 - Crud-interface; admin käyttäjät voivat muokata joitain pelin datoja.
+
+Login-näkymä
+
+![](https://github.com/LauriKorte/HatsOff/blob/master/assets/login.png)
+***
+Hattuja (käyttäjien avatarit)
+
+![](https://github.com/LauriKorte/HatsOff/blob/master/assets/hats.png)
+***
+Alustavaa applikaationäkymää (siis kaupunkia kuvaava kartta)
+
+![](https://github.com/LauriKorte/HatsOff/blob/master/assets/map.png)
