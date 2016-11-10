@@ -9,5 +9,4 @@ Documentations can be found below. All documentations are in **Finnish**.
 | Dokumentaatio | Huomioitavaa |
 |:--|:--|
 | [Suunnitelma](planning) | Virallinen suunnitelma |
-| [Vaatimusmäärittely](requirements-specification) | Tulossa... |
 | [Loppudokumentaatio](final-report) | Tulossa... |
