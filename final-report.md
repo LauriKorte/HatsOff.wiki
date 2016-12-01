@@ -80,6 +80,8 @@ Ohjelman asennus tapahtuu seuraavasti:
 * Web.config tiedostoon täytyy vaihtaa oikea connectionstring MySQL kantaa varten
 
 # 3. Kuvankaappaukset
+![](https://github.com/LauriKorte/HatsOff/blob/master/assets/beingsocial.png)
+![](https://github.com/LauriKorte/HatsOff/blob/master/assets/getready.png)
 
 # 4. Ohjelman tarvitsemat tiedostot
 
