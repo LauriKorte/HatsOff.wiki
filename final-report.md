@@ -38,11 +38,22 @@ Tämä ohjelma toteutettiin IIO13200 ASP.NET-ohjelmointikurssin harjoitustyönä
 Varsinaista vaatimusmäärittelyä ei koskaan toteutettu, mutta joitain ideoita on ollut mukana alusta asti. Nämä voidaan lukea [projektisuunnitelmasta](planning), mutta niitä luetellaan myös seuraavaksi:
 
 Toteutuneet vaatimukset:
-* asd
+* Käyttäjän rekisteröityminen ja kirjautuminen sovellukseen käyttäen MySql-tietokantaa.
+* Sovelluksen päänäkymä, jossa muut käyttäjät voidaan nähdä liikkumassa.
+* Käyttäjä pystyy keskustelemaan muiden käyttäjien kanssa.
 
 ## 1.2 Ei-toteutetut toiminnalliset vaatimukset
+Sovellus sisältää myös suunniteltuja ominaisuuksia, joita ei liitetty lopulliseen tuotokseen.
+
+Ei-toteutetut vaatimukset:
+* "Top Hatters"-highscore lista, koska sovellukseen ei ole lisättynä taistelumekaniikkaa.
+* Crud-interface; sovelluksessa ei ole admin käyttäjää.
 
 ## 1.3 Ylimääräiset ominaisuudet
+Koska teknologioiden opettelut veivät siivun varatuista resursseistamme, emme voineet lisätä kaikkea mitä olisimme halunneet
+
+Ylimääräisiä ominaisuuksia:
+* 
 
 ## 1.4 Ei-toiminnalliset vaatimukset
 
