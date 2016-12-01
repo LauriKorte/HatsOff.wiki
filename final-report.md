@@ -50,7 +50,7 @@ Ei-toteutetut vaatimukset:
 * Crud-interface; sovelluksessa ei ole admin käyttäjää.
 
 ## 1.3 Ylimääräiset ominaisuudet
-Koska teknologioiden opettelut veivät siivun varatuista resursseistamme, emme voineet lisätä kaikkea mitä olisimme halunneet
+Koska teknologioiden opettelut veivät siivun varatuista resursseistamme, emme voineet lisätä kaikkea mitä olisimme halunneet. 
 
 Ylimääräisiä ominaisuuksia:
 * Chat
