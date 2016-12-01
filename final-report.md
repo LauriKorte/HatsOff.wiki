@@ -53,17 +53,21 @@ Ei-toteutetut vaatimukset:
 Koska teknologioiden opettelut veivät siivun varatuista resursseistamme, emme voineet lisätä kaikkea mitä olisimme halunneet
 
 Ylimääräisiä ominaisuuksia:
-* 
+* Chat
 
 ## 1.4 Ei-toiminnalliset vaatimukset
 
 # 2. Asennus
 
 ## 2.1 Huomioitavaa asennuksessa
+* Peli vaatii .NET 4.5.2 yhteensopivan palvelimen ja MySQL kannan
+* Release build kuuluisi toimia sellaisenaan .NET 4.5.2 yhteensopivalla palvelimella
 
 ## 2.2 Tarvittavat kirjastot
+* Tarvittavat kirjastot löytyvät packages.config tiedostosta ja visual studion kuuluisi ladata ne automaattisesti
 
 ## 2.3 Konfiguroitavat asiat
+* Web.config tiedostoon täytyy vaihtaa oikea connectionstring MySQL kantaa varten
 
 # 3. Kuvankaappaukset
 
