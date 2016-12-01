@@ -114,6 +114,8 @@ Monisäikeinen ohjelmointi ja säikeiden kontrollointi.
 
 ## 6.2 Haasteita
 
+Aika, 
+
 ## 6.3 Parannettavaa
 
 # 7. Projekti
