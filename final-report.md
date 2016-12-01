@@ -123,6 +123,7 @@ Paljon meni jatkokehitykseen, ettö ehkä ois lisä aika iha bueno
 # 7. Projekti
 
 ## 7.1 Tekijät
+Projekti tuotettiin kolmen (3) hengen ryhmässä, johon kuuluivat Eppu Heilimo, Lauri Korte ja Antti Mäkelä.
 
 ## 7.2 Vastuut
 
