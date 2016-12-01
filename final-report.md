@@ -58,21 +58,27 @@ Ylimääräisiä ominaisuuksia:
 * Chat
 
 ## 1.4 Ei-toiminnalliset vaatimukset
+Tietoturvallisuus:
+
+Käyttäjien kirjautumistiedot salataan SHA512-menetelmällä sekä suolataan, jonka jälkeen ne tallennetaan tietokantaan. Turvallisuutta voidaan käyttäjien kannalta pitää hyvällä tasolla, mutta emme suosittele käyttämään sellaisia tunnuksia, joita käyttäjä saattaa käyttää jossain toisessa palvelussa. Tämä on oman turvallisuutenne vuoksi.
 
 # 2. Asennus
 
-Ohjelman asennus tapahtuu seuraavasti:   
-1. Kloonaa tämä repositorio
-2. Avaa Visual studio solution
-3. Jos VS2015 ei lataa vaadittuja paketteja automaattisesti, kirjoita Nuget package manager consoleen "nuget restore"
-4. Valitse build valikosta "publish hatsoff"
-5. Profile kohdassa, luo uusi profiili
-6. Valitse publish method FTP
-7. Syötä palvelin tiedot
-8. Paina publish
+Ohjelman asennus tapahtuu seuraavasti: 
+  
+1. Kloonaa tämä repositorio  
+2. Avaa Visual Studio solution  
+3. Jos VS2015 ei lataa vaadittuja paketteja automaattisesti, kirjoita Nuget "Package Manager" konsoliin "nuget restore"  
+4. Valitse "build" valikosta "publish hatsoff"  
+5. Profile kohdassa luo uusi profiili  
+6. Valitse publish method FTP  
+7. Syötä palvelin tiedot  
+8. Paina "publish"  
+
+Tämän jälkeen odota, kunnes ohjelma ilmoittaa onnistuneesta julkaisusta.
 
 ## 2.1 Huomioitavaa asennuksessa
-* Ohjelma vaatii .NET 4.5.2 yhteensopivan Windows palvelimen ja MySQL kannan
+* Ohjelma vaatii .NET 4.5.2 yhteensopivan Windows palvelimen ja MySQL-tietokannan
 * Release build kuuluisi toimia sellaisenaan .NET 4.5.2 yhteensopivalla palvelimella
 
 ## 2.2 Tarvittavat kirjastot
