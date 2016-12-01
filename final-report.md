@@ -59,7 +59,7 @@ Ylimääräisiä ominaisuuksia:
 
 # 2. Asennus
 
-Ohjelman asennus tapahtuu seuraavasti:
+Ohjelman asennus tapahtuu seuraavasti:   
 1. Kloonaa tämä repositorio
 2. Avaa Visual studio solution
 3. Jos VS2015 ei lataa vaadittuja paketteja automaattisesti, kirjoita Nuget package manager consoleen "nuget restore"
