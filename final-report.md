@@ -19,7 +19,7 @@ Tekijät: Eppu Heilimo, Lauri Korte ja Antti Mäkelä.
 4. [**Ohjelman tarvitsemat tiedostot**](#4-ohjelman-tarvitsemat-tiedostot)  
 4.1 [Tietokanta](#41-tietokanta)  
 4.2 [Huomioitavaa](#42-huomioitavaa)  
-5. [**Bugit, ongelmat ja jatkokehitys**](#5-bugit,-ongelmat-ja-jatkokehitys)
+5. [**Bugit, ongelmat ja jatkokehitys**](#5-bugit-ongelmat-ja-jatkokehitys)
 6. [**Yhteenveto**](#6-yhteenveto)  
 6.1 [Mitä opimme?](#61-mitä-opimme)  
 6.2 [Haasteita](#62-haasteita)  
