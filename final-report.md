@@ -114,9 +114,11 @@ Monisäikeinen ohjelmointi ja säikeiden kontrollointi.
 
 ## 6.2 Haasteita
 
-Aika, 
+Aika, SignalR, palvelimen ja clientin synkronointi, 
 
 ## 6.3 Parannettavaa
+
+Paljon meni jatkokehitykseen, ettö ehkä ois lisä aika iha bueno
 
 # 7. Projekti
 
