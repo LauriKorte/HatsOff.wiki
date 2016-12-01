@@ -34,6 +34,8 @@ Tekijät: Eppu Heilimo, Lauri Korte ja Antti Mäkelä.
 # 1. Tietoa ohjelmasta
 Tämä ohjelma toteutettiin IIO13200 ASP.NET-ohjelmointikurssin harjoitustyönä syksyllä 2016. Ohjelma on eräänlainen "graafinen reaaliaikainen sosiaalinen media", jota eräät voivat myös kutsua "peliksi", vaikkei se sitä varsinaisesti olekaan. Kyseessä on netissä toimiva ohjelma, joka sijoitettu GoDaddy-palveluun. Jokainen, jolla on käytössään tietokone sekä internet yhteys voivat käyttää ohjelmaa.
 
+Palvelinpuolen ohjelmistot ovat kirjoitettu C# ASP.NET teknologiaa käyttäen. Client-side rajapinta on kirjoitettu suureksi osaksi JavaScriptillä sekä TypeScriptillä.
+
 ## 1.1 Toteutetut toiminnalliset vaatimukset
 Varsinaista vaatimusmäärittelyä ei koskaan toteutettu, mutta joitain ideoita on ollut mukana alusta asti. Nämä voidaan lukea [projektisuunnitelmasta](planning), mutta niitä luetellaan myös seuraavaksi:
 
@@ -85,11 +87,19 @@ Ohjelman asennus tapahtuu seuraavasti:
 
 # 4. Ohjelman tarvitsemat tiedostot
 
+Ohjelma tarvitsee useita tiedostoja sekä asiakkaan että palvelimen puolella, mistä useat näistä on jaettu. Päädyttiin käyttämään JSON formaattia sen helpon JavaScript integraation vuoksi.
+
 ## 4.1 Tietokanta
+
+
 
 ## 4.2 Huomioitavaa
 
 # 5. Bugit, ongelmat ja jatkokehitys
+
+Ohjelmiston kilpailullinen kaksintaisteluominaisuus poistettiin käytöstä sen bugien ja ongelmien vuoksi. Resurssien loppumisen vuoksi se siirrettiin jatkokehitykseen.
+
+Server - Client yhteys ei ole täysin aukoton: käyttäjä voi kokea yhteyden katkonaisuuksia palvelimesta riippuen.
 
 # 6. Yhteenveto
 
