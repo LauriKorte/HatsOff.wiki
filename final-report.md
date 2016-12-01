@@ -105,6 +105,11 @@ Server - Client yhteys ei ole täysin aukoton: käyttäjä voi kokea yhteyden ka
 
 ## 6.1 Mitä opimme?
 
+Client server yhteys tulisi suunnitella perusteellisemmin.
+Opimme tehokasta TypeScript ohjelmointikieltä.
+NuGet pakettien käsittely.
+Ei kannata toivoa liikaa Linuxin ja ASP.NET:in yhteensopivuudesta.
+
 ## 6.2 Haasteita
 
 ## 6.3 Parannettavaa
