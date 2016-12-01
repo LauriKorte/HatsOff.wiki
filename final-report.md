@@ -1,8 +1,10 @@
-#Loppudokumentaatio
+# Loppudokumentaatio
 
 Tämä on virallinen loppudokumentaatio IIO13200 ASP.NET-ohjelmointikurssin harjoitustyölle, joka toteutettiin syksyllä 2016. Harjoitustyö tehtiin kolmen (3) ryhmäläisen voimin.
 
 Tekijät: Eppu Heilimo, Lauri Korte ja Antti Mäkelä.
+
+# Sisältö
 
 1. [**Tietoa ohjelmasta**](#1-tietoa-ohjelmasta)  
 1.1 [Toteutetut toiminnalliset vaatimukset](#11-toiminnalliset-vaatimukset)  
@@ -30,3 +32,24 @@ Tekijät: Eppu Heilimo, Lauri Korte ja Antti Mäkelä.
 *** 
 
 # 1. Tietoa ohjelmasta
+## 1.1 Toteutetut toiminnalliset vaatimukset
+## 1.2 Ei-toteutetut toiminnalliset vaatimukset
+## 1.3 Ylimääräiset ominaisuudet
+## 1.4 Ei-toiminnalliset vaatimukset
+# 2. Asennus
+## 2.1 Huomioitavaa asennuksessa
+## 2.2 Tarvittavat kirjastot
+## 2.3 Konfiguroitavat asiat
+# 3. Kuvankaappaukset
+# 4. Ohjelman tarvitsemat tiedostot
+## 4.1 Tietokanta
+## 4.2 Huomioitavaa
+# 5. Bugit, ongelmat ja jatkokehitys
+# 6. Yhteenveto
+## 6.1 Mitä opimme?
+## 6.2 Haasteita
+## 6.3 Parannettavaa
+# 7. Projekti
+## 7.1 Tekijät
+## 7.2 Vastuut
+## 7.3 Arvosanaehdotukset
