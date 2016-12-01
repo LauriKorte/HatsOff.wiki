@@ -59,8 +59,18 @@ Ylimääräisiä ominaisuuksia:
 
 # 2. Asennus
 
+Ohjelman asennus tapahtuu seuraavasti:
+1. Kloonaa tämä repositorio
+2. Avaa Visual studio solution
+3. Jos VS2015 ei lataa vaadittuja paketteja automaattisesti, kirjoita Nuget package manager consoleen "nuget restore"
+4. Valitse build valikosta "publish hatsoff"
+5. Profile kohdassa, luo uusi profiili
+6. Valitse publish method FTP
+7. Syötä palvelin tiedot
+8. Paina publish
+
 ## 2.1 Huomioitavaa asennuksessa
-* Peli vaatii .NET 4.5.2 yhteensopivan palvelimen ja MySQL kannan
+* Ohjelma vaatii .NET 4.5.2 yhteensopivan palvelimen ja MySQL kannan
 * Release build kuuluisi toimia sellaisenaan .NET 4.5.2 yhteensopivalla palvelimella
 
 ## 2.2 Tarvittavat kirjastot
