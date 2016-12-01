@@ -25,4 +25,8 @@ Tekijät: Eppu Heilimo, Lauri Korte ja Antti Mäkelä.
 7. [**Projekti**](#7-projekti)  
 7.1 [Tekijät](#71-tekijät)  
 7.2 [Vastuut](#72-vastuut)  
-7.3 [Arvosanaehdotukset](#73-arvosanaehdotukset)  
+7.3 [Arvosanaehdotukset](#73-arvosanaehdotukset) 
+
+*** 
+
+# 1. Tietoa ohjelmasta
