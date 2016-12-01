@@ -72,7 +72,7 @@ Ohjelman asennus tapahtuu seuraavasti:
 8. Paina publish
 
 ## 2.1 Huomioitavaa asennuksessa
-* Ohjelma vaatii .NET 4.5.2 yhteensopivan palvelimen ja MySQL kannan
+* Ohjelma vaatii .NET 4.5.2 yhteensopivan Windows palvelimen ja MySQL kannan
 * Release build kuuluisi toimia sellaisenaan .NET 4.5.2 yhteensopivalla palvelimella
 
 ## 2.2 Tarvittavat kirjastot
@@ -109,6 +109,8 @@ Client server yhteys tulisi suunnitella perusteellisemmin.
 Opimme tehokasta TypeScript ohjelmointikieltä.
 NuGet pakettien käsittely.
 Ei kannata toivoa liikaa Linuxin ja ASP.NET:in yhteensopivuudesta.
+Monisäikeinen ohjelmointi ja säikeiden kontrollointi.
+
 
 ## 6.2 Haasteita
 
