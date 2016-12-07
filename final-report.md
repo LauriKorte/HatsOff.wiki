@@ -98,29 +98,6 @@ Ohjelma tarvitsee useita tiedostoja sekä asiakkaan että palvelimen puolella, m
 ## 4.1 Tietokanta
 
 Ohjelma käyttää MySQL-tietokantaa. Resurssien loppumisen vuoksi tietokannan alkuperäinen tietokannan kokonaisuus ei toteutunut. .NET ohjelmointikurssin aikana toteutettiin vain kirjautuminen ja rekisteröityminen ohjelman puolella. Tietokanta itsessään on suunniteltu ja toteutettu sisältämään enemmän tietoa pelaajasta/käyttäjästä. Ohjelma käyttää Json-formaattia staattisen tiedon tallentamiseen (Esim. Pelikartan tiedot, mahdolliset hatut).
-
-Json hattu kannan formaatti:
-`   
-"0":    
-  {   
-    "name": "hat1",   
-    "description": "This is a test item, It's sparkles inits glory!",   
-    "basepower": 5,   
-    "attributeid": 0,   
-    "stamina": 10,   
-    "attributedefense": {   
-      "1": 0,   
-      "2": 0,   
-      "3": 0,   
-      "4": 0   
-    },   
-    "rarity": 10,   
-    "type": "hat",   
-    "wearable": "hat",   
-    "appearance": "hat1",   
-    "effect": "none"   
-  }   
-`
 Suuri osa hattu -tietokannan tiedoista on tarkoitettu jatkokehitykseen.
 
 ## 4.2 Huomioitavaa
