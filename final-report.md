@@ -123,7 +123,7 @@ Monisäikeinen ohjelmointi ja säikeiden kontrollointi.
 
  * Aika - Loppui kesken   
  * SignalR - Kuuluisi helpottaa TCP-yhteyksien luomista, mutta opettelu vaati yllättävän paljon aikaa
- * Palvelimen ja clientin synkronointi - Peli on sidottu ns. "Frames per second" lukuun (Kuinka monta kertaa sekunnissa webgl piirtää pelin selaimeen), joten palvelimen päivitys/broadcast taajuus oli vaikea synkronoida clientin kanssa.
+ * Palvelimen ja clientin synkronointi - Pelin logiikka on sidottu ns. "Frames per second" lukuun (Kuinka monta kertaa sekunnissa WebGL piirtää pelin selaimeen), joten palvelimen päivitys/broadcast taajuus oli vaikea synkronoida clientin kanssa.
 
 ## 6.3 Parannettavaa
 
@@ -144,4 +144,3 @@ Antti Mäkelä - Client puolen moottori / Grafiikka ohjelmointi
 Huom. Vastuut eivät tarkoita, että henkilö olisi toteuttanut vastuualueen yksin, vaan jokainen ryhmän jäsen oli tekemisissä jokaisen alueen kanssa. 
 
 ## 7.3 Arvosanaehdotukset
-
