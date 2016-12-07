@@ -121,7 +121,9 @@ Monisäikeinen ohjelmointi ja säikeiden kontrollointi.
 
 ## 6.2 Haasteita
 
-Aika, SignalR, palvelimen ja clientin synkronointi, 
+ * Aika - Loppui kesken   
+ * SignalR - Kuuluisi helpottaa TCP-yhteyksien luomista, mutta opettelu vaati yllättävän paljon aikaa
+ * Palvelimen ja clientin synkronointi - Peli on sidottu ns. "Frames per second" lukuun (Kuinka monta kertaa sekunnissa webgl piirtää pelin selaimeen), joten palvelimen päivitys/broadcast taajuus oli vaikea synkronoida clientin kanssa.
 
 ## 6.3 Parannettavaa
 
