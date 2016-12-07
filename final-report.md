@@ -137,9 +137,9 @@ Projekti tuotettiin kolmen (3) hengen ryhmässä, johon kuuluivat Eppu Heilimo, 
 
 ## 7.2 Vastuut
 
-Eppu Heilimo - SignalR / Palvelimen ja clientin synkronointi
-Lauri Korte - Tietokanta ja sen käsittely / Html interface
-Antti Mäkelä - Client puolen moottori / Grafiikka ohjelmointi
+ * Eppu Heilimo - SignalR / Palvelimen ja clientin synkronointi
+ * Lauri Korte - Tietokanta ja sen käsittely / Html interface
+ * Antti Mäkelä - Client puolen moottori / Grafiikka ohjelmointi
 
 Huom. Vastuut eivät tarkoita, että henkilö olisi toteuttanut vastuualueen yksin, vaan jokainen ryhmän jäsen oli tekemisissä jokaisen alueen kanssa. 
 
