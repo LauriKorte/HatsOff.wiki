@@ -10,3 +10,5 @@ Documentations can be found below. All documentations are in **Finnish**.
 |:--|:--|
 | [**Suunnitelma**](planning) | Virallinen suunnitelma |
 | [**Loppudokumentaatio**](final-report) | Virallinen loppudokumentaatio |
+
+### Ohjelmaan pääsee käsiksi [**hatsoff.trinedy.eu**](http://hatsoff.trinedy.eu) osoitteesta.
