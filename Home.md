@@ -8,5 +8,5 @@ Documentations can be found below. All documentations are in **Finnish**.
 
 | Dokumentaatio | Huomioitavaa |
 |:--|:--|
-| [Suunnitelma](planning) | Virallinen suunnitelma |
-| [Loppudokumentaatio](final-report) | Tulossa... |
+| [**Suunnitelma**](planning) | Virallinen suunnitelma |
+| [**Loppudokumentaatio**](final-report) | Virallinen loppudokumentaatio |
