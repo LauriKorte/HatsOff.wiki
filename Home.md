@@ -1,10 +1,10 @@
 # Welcome to HatsOff wiki!
 
-This repository contains the game for the IIO13200 .NET programming course during the Fall of 2016.
+Tämä repositorio sisältää ASP.NET IIO13200-kurssille tehdyn harjoitustyön syksyllä 2016.
 
-Documentations can be found below. All documentations are in **Finnish**.
+Dokumentit löydät alla olevasta taulukosta.
 
-###Makers of the game: Eppu Heilimo, Lauri Korte & Antti Mäkelä
+### Pelin tekijät: Eppu Heilimo, Lauri Korte & Antti Mäkelä
 
 | Dokumentaatio | Huomioitavaa |
 |:--|:--|
