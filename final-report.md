@@ -144,3 +144,8 @@ Projekti tuotettiin kolmen (3) hengen ryhmässä, johon kuuluivat Eppu Heilimo, 
 Huom. Vastuut eivät tarkoita, että henkilö olisi toteuttanut vastuualueen yksin, vaan jokainen ryhmän jäsen oli tekemisissä jokaisen alueen kanssa. 
 
 ## 7.3 Arvosanaehdotukset
+Ryhmään kuului kolme (3) henkeä. Tällöin maksimi pistemäärä harjoitustyöstämme on **90 pistettä**, eli jokainen ryhmäläinen saisi maksimissaan **30 pistettä**.
+
+Ehdotus kokonaispisteistä: **87/90**
+
+Pisteiden jakautuminen ryhmäläisten kesken: **Pisteet on katsottu jakautuvan tasan (29 & 29 & 29), eli 29/30 jokaiselle**
