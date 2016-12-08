@@ -59,7 +59,7 @@ Ylimääräisiä ominaisuuksia:
 ## 1.4 Ei-toiminnalliset vaatimukset
 Tietoturvallisuus:
 
-Käyttäjien kirjautumistiedot salataan SHA512-menetelmällä sekä suolataan, jonka jälkeen ne tallennetaan tietokantaan. Turvallisuutta voidaan käyttäjien kannalta pitää hyvällä tasolla, mutta emme suosittele käyttämään sellaisia tunnuksia, joita käyttäjä saattaa käyttää jossain toisessa palvelussa. Tämä on oman turvallisuutenne vuoksi.
+Käyttäjien kirjautumistiedot salataan SHA512-menetelmällä sekä suolataan, jonka jälkeen ne tallennetaan tietokantaan. Turvallisuutta voidaan käyttäjien kannalta pitää hyvällä tasolla, mutta emme suosittele käyttämään sellaisia tunnuksia, joita käyttäjä saattaa käyttää jossain toisessa palvelussa. Tämä on vain varotoimenpide.
 
 # 2. Asennus
 
@@ -114,7 +114,7 @@ Server - Client yhteys ei ole täysin aukoton: käyttäjä voi kokea yhteyden ka
 Palvelin ei ole mikään tehomylly, sen huomattiin kaatuvan jo seminaariesittelyssä. Tästä ei kuitenkaan ole täyttä varmuutta; kyseessä on saattanut myös olla palvelimesta riippumaton muuttuja.
 
 # 6. Yhteenveto
-Tässä luvussa käsittelemme, mitä oli
+Tässä luvussa käsittelemme, mitä opimme, mitä haasteita meillä työhön liittyen oli sekä mitä olisi voinut tehdä toisin.
 
 ## 6.1 Mitä opimme?
 
