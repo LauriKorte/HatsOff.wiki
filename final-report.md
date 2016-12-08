@@ -99,8 +99,11 @@ Ohjelma tarvitsee useita tiedostoja sekä asiakkaan että palvelimen puolella, m
 Ohjelma käyttää MySQL-tietokantaa. Resurssien loppumisen vuoksi tietokannan alkuperäinen kokonaisuus ei toteutunut. .NET ohjelmointikurssin aikana toteutettiin vain kirjautuminen ja rekisteröityminen ohjelman puolella. Tietokanta itsessään on suunniteltu ja toteutettu sisältämään enemmän tietoa pelaajasta/käyttäjästä. Ohjelma käyttää Json-formaattia staattisen tiedon tallentamiseen (Esim. Pelikartan tiedot, mahdolliset hatut).
 Suuri osa hattu- tietokannan tiedoista on tarkoitettu jatkokehitykseen.
 
-Kuvan tietokannan rakenteesta löydät alta.  
+Kuvan tietokannan rakenteesta löydät alta. Kyseessä on Labranetin MySql-kanta, joka on hieman vanhempi versio nykyisin käytössä olevasta, mikä vuorostaan sijaitsee GoDaddy-palvelimella.
+  
 ![database_ermodel](https://github.com/LauriKorte/HatsOff/blob/master/assets/database.PNG)
+
+GoDaddy-palvelimella on esimerkiksi Inventory_has_Items- välitaulu, jota on tarkoitus käyttää tulevaisuudessa, jos ohjelmaan implementoidaan käyttäjien inventaario ja taistelumekaniikka.
 
 # 5. Bugit, ongelmat ja jatkokehitys
 
@@ -108,16 +111,20 @@ Ohjelmiston kilpailullinen kaksintaisteluominaisuus poistettiin käytöstä sen 
 
 Server - Client yhteys ei ole täysin aukoton: käyttäjä voi kokea yhteyden katkonaisuuksia palvelimesta riippuen.
 
+Palvelin ei ole mikään tehomylly, sen huomattiin kaatuvan jo seminaariesittelyssä. Tästä ei kuitenkaan ole täyttä varmuutta; kyseessä on saattanut myös olla palvelimesta riippumaton muuttuja.
+
 # 6. Yhteenveto
+Tässä luvussa käsittelemme, mitä oli
 
 ## 6.1 Mitä opimme?
 
-Client server yhteys tulisi suunnitella perusteellisemmin.
-Opimme tehokasta TypeScript ohjelmointikieltä.
-NuGet pakettien käsittely.
-Ei kannata toivoa liikaa Linuxin ja ASP.NET:in yhteensopivuudesta.
-Monisäikeinen ohjelmointi ja säikeiden kontrollointi.
-
+* Client server yhteys tulisi suunnitella perusteellisemmin.
+* Opimme tehokasta TypeScript ohjelmointikieltä.
+* NuGet pakettien käsittely.
+* Ei kannata toivoa liikaa Linuxin ja ASP.NET:in yhteensopivuudesta.
+* Monisäikeinen ohjelmointi ja säikeiden kontrollointi.
+* Karttojen luontia varten käytettävä Tiled-ohjelma.
+* SignalR:n käyttö ei oikeastaan ollut tarkoituksenmukaista.
 
 ## 6.2 Haasteita
 
