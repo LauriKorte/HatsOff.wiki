@@ -4,7 +4,7 @@ Tämä on virallinen loppudokumentaatio IIO13200 ASP.NET-ohjelmointikurssin harj
 
 Tekijät: Eppu Heilimo, Lauri Korte ja Antti Mäkelä.
 
-### Harjoitustyöhön pääsee käsiksi [**hatsoff.trinedy.eu**](http://hatsoff.trinedy.eu) osoitteesta.
+### Ohjelmaan pääsee käsiksi [**hatsoff.trinedy.eu**](http://hatsoff.trinedy.eu) osoitteesta.
 
 # Sisältö
 
