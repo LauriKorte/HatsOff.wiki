@@ -18,7 +18,6 @@ Tekijät: Eppu Heilimo, Lauri Korte ja Antti Mäkelä.
 3. [**Kuvankaappaukset**](#3-kuvankaappaukset)
 4. [**Ohjelman tarvitsemat tiedostot**](#4-ohjelman-tarvitsemat-tiedostot)  
 4.1 [Tietokanta](#41-tietokanta)  
-4.2 [Huomioitavaa](#42-huomioitavaa)  
 5. [**Bugit, ongelmat ja jatkokehitys**](#5-bugit-ongelmat-ja-jatkokehitys)
 6. [**Yhteenveto**](#6-yhteenveto)  
 6.1 [Mitä opimme?](#61-mitä-opimme)  
@@ -100,10 +99,8 @@ Ohjelma tarvitsee useita tiedostoja sekä asiakkaan että palvelimen puolella, m
 Ohjelma käyttää MySQL-tietokantaa. Resurssien loppumisen vuoksi tietokannan alkuperäinen kokonaisuus ei toteutunut. .NET ohjelmointikurssin aikana toteutettiin vain kirjautuminen ja rekisteröityminen ohjelman puolella. Tietokanta itsessään on suunniteltu ja toteutettu sisältämään enemmän tietoa pelaajasta/käyttäjästä. Ohjelma käyttää Json-formaattia staattisen tiedon tallentamiseen (Esim. Pelikartan tiedot, mahdolliset hatut).
 Suuri osa hattu- tietokannan tiedoista on tarkoitettu jatkokehitykseen.
 
-Kuvan tietokannan rakenteesta löydät alta.
+Kuvan tietokannan rakenteesta löydät alta.  
 ![database_ermodel](https://github.com/LauriKorte/HatsOff/blob/master/assets/database.PNG)
-
-## 4.2 Huomioitavaa
 
 # 5. Bugit, ongelmat ja jatkokehitys
 
