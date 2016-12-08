@@ -4,6 +4,8 @@ Tämä on virallinen loppudokumentaatio IIO13200 ASP.NET-ohjelmointikurssin harj
 
 Tekijät: Eppu Heilimo, Lauri Korte ja Antti Mäkelä.
 
+### Harjoitustyöhön pääsee käsiksi [**hatsoff.trinedy.eu**](http://hatsoff.trinedy.eu) osoitteesta.
+
 # Sisältö
 
 1. [**Tietoa ohjelmasta**](#1-tietoa-ohjelmasta)  
@@ -87,6 +89,8 @@ Tämän jälkeen odota, kunnes ohjelma ilmoittaa onnistuneesta julkaisusta.
 * Web.config tiedostoon täytyy vaihtaa oikea connectionstring MySQL kantaa varten
 
 # 3. Kuvankaappaukset
+Nämä kuvankaappaukset ovat esimerkki tapauksia sovelluksesta.
+
 ![](https://github.com/LauriKorte/HatsOff/blob/master/assets/beingsocial.png)
 ![](https://github.com/LauriKorte/HatsOff/blob/master/assets/getready.png)
 
