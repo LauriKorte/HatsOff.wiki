@@ -7,7 +7,7 @@ Tekijät: Eppu Heilimo, Lauri Korte ja Antti Mäkelä.
 # Sisältö
 
 1. [**Tietoa ohjelmasta**](#1-tietoa-ohjelmasta)  
-1.1 [Toteutetut toiminnalliset vaatimukset](#11-toiminnalliset-vaatimukset)  
+1.1 [Toteutetut toiminnalliset vaatimukset](#11-toteutetut-toiminnalliset-vaatimukset)  
 1.2 [Ei-toteutetut toiminnalliset vaatimukset](#12-ei-toteutetut-toiminnalliset-vaatimukset)  
 1.3 [Ylimääräiset ominaisuudet](#13-ylimääräiset-ominaisuudet)  
 1.4 [Ei-toiminnalliset vaatimukset](#14-ei-toiminnalliset-vaatimukset)
