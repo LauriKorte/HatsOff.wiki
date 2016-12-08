@@ -146,6 +146,6 @@ Huom. Vastuut eivät tarkoita, että henkilö olisi toteuttanut vastuualueen yks
 ## 7.3 Arvosanaehdotukset
 Ryhmään kuului kolme (3) henkeä. Tällöin maksimi pistemäärä harjoitustyöstämme on **90 pistettä**, eli jokainen ryhmäläinen saisi maksimissaan **30 pistettä**.
 
-Ehdotus kokonaispisteistä: **87/90**
+Ehdotus kokonaispisteistä: **84/90**
 
-Pisteiden jakautuminen ryhmäläisten kesken: **Pisteet on katsottu jakautuvan tasan (29 & 29 & 29), eli 29/30 jokaiselle**
+Pisteiden jakautuminen ryhmäläisten kesken: **Pisteet on katsottu jakautuvan tasan (28 & 28 & 28), eli 28/30 jokaiselle**
