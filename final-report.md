@@ -101,7 +101,7 @@ Ohjelma käyttää MySQL-tietokantaa. Resurssien loppumisen vuoksi tietokannan a
 Suuri osa hattu- tietokannan tiedoista on tarkoitettu jatkokehitykseen.
 
 Kuvan tietokannan rakenteesta löydät alta.
-[database_ermodel](https://github.com/LauriKorte/HatsOff/blob/master/assets/database.PNG)
+![database_ermodel](https://github.com/LauriKorte/HatsOff/blob/master/assets/database.PNG)
 
 ## 4.2 Huomioitavaa
 
